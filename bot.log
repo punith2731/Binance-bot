@@ -1,0 +1,7 @@
+[2025-11-02T12:57:23.959307] INFO: Project created. Replace with runtime logs.
+[2025-11-02 18:44:48,301] INFO: Placing market order: {payload}
+[2025-11-02 18:44:48,301] INFO: Executed (mock): {'orderId': 1762089288, 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '60000.0'}
+[2025-11-02 18:47:37,781] INFO: Placing market order: {payload}
+[2025-11-02 18:47:37,781] INFO: Executed (mock): {'orderId': 1762089457, 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '60000.0'}
+[2025-11-02 18:49:04,492] INFO: Placing limit order: {payload}
+[2025-11-02 18:49:04,492] INFO: Limit order placed (mock). Waiting for fill simulation...
